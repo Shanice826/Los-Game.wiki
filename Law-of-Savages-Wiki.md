@@ -1,5 +1,7 @@
 # Laws of Savages Wiki
 
+Welcome to the Law of Savages Wiki page! Here you will find documented information about the game, updates, gameplay, story, and more soon to come! This is a continuous work in progress. 
+
 # Table of Contents
 
 1. [The Story of Law of Savages](#The-Story-of-Law-of-Savages)
